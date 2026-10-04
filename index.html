@@ -3,6 +3,12 @@
   <head>
     <meta charset="utf-8" />
     <title>Mon jeu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
     <script
       src="https://cdn.jsdelivr.net/npm/phaser@v3.90.0/dist/phaser.js"
@@ -10,5 +16,59 @@
     ></script>
     <script src="script.js" defer></script>
   </head>
-  <body></body>
+  <body>
+    <aside class="controls">
+      <img
+        class="controls-avatar"
+        src="assets/sprites/pink_monster/Pink_Monster.png"
+        alt=""
+      />
+      <h1>Pink Monster</h1>
+      <p class="controls-goal">
+        Ramasse les pièces et touche le drapeau le plus vite possible !
+      </p>
+
+      <h2>Commandes</h2>
+      <ul class="keys">
+        <li>
+          <span class="keycaps"><kbd>←</kbd><kbd>→</kbd></span>
+          <span>Se déplacer</span>
+        </li>
+        <li>
+          <span class="keycaps"><kbd>↑</kbd></span>
+          <span>Sauter</span>
+        </li>
+        <li>
+          <span class="keycaps"><kbd>↑</kbd><kbd>↑</kbd></span>
+          <span>Double saut</span>
+        </li>
+        <li>
+          <span class="keycaps"><kbd>Maj</kbd></span>
+          <span>Dash</span>
+        </li>
+        <li>
+          <span class="keycaps"><kbd>A</kbd></span>
+          <span>Attaque</span>
+        </li>
+        <li>
+          <span class="keycaps"><kbd>S</kbd></span>
+          <span>Lancer un rocher</span>
+        </li>
+        <li>
+          <span class="keycaps"><kbd>Entrée</kbd></span>
+          <span>Commencer / rejouer</span>
+        </li>
+      </ul>
+    </aside>
+
+    <main id="game" class="game-container">
+      <!-- Écran de départ, par-dessus le canvas (masqué par script.js) -->
+      <div id="start-screen" class="start-screen">
+        <button id="start-button" class="start-button" type="button">
+          Start
+        </button>
+        <p>ou appuie sur <kbd>Entrée</kbd></p>
+      </div>
+    </main>
+  </body>
 </html>
